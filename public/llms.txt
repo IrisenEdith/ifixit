@@ -12,8 +12,8 @@
 
 ## Pagina's
 
-- [Home](https://ifixit-be.netlify.app/): computer- en laptopherstelling in Diepenbeek
-- [Diensten & prijzen](https://ifixit-be.netlify.app/diensten/): diagnose, scherm en batterij vervangen, SSD/RAM-upgrade, reiniging, Windows installeren, virus verwijderen, back-up, wifi
-- [Over Iris](https://ifixit-be.netlify.app/over-mij/)
-- [Veelgestelde vragen](https://ifixit-be.netlify.app/faq/)
-- [Contact](https://ifixit-be.netlify.app/contact/)
+- [Home](https://novacomputers.netlify.app/): computer- en laptopherstelling in Diepenbeek
+- [Diensten & prijzen](https://novacomputers.netlify.app/diensten/): diagnose, scherm en batterij vervangen, SSD/RAM-upgrade, reiniging, Windows installeren, virus verwijderen, back-up, wifi
+- [Over Iris](https://novacomputers.netlify.app/over-mij/)
+- [Veelgestelde vragen](https://novacomputers.netlify.app/faq/)
+- [Contact](https://novacomputers.netlify.app/contact/)
