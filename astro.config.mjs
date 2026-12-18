@@ -3,7 +3,7 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://ifixit.be',
+  site: 'https://ifixit-be.netlify.app',
   integrations: [sitemap()],
   vite: {
     plugins: [tailwindcss()],
