@@ -3,8 +3,8 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://ifixit.be',
-  integrations: [sitemap()],
+  site: 'https://novacomputers.netlify.app',
+  integrations: [sitemap({ filter: (page) => !page.includes('/contact/bedankt/') })],
   vite: {
     plugins: [tailwindcss()],
   },

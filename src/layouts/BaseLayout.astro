@@ -7,39 +7,91 @@ interface Props {
   title: string;
   description: string;
   path?: string;
+  noindex?: boolean;
 }
 
-const { title, description, path = "/" } = Astro.props;
+const { title, description, path = "/", noindex = false } = Astro.props;
 const siteName = "NovaComputers";
 const fullTitle = title.includes(siteName) ? title : `${title} | ${siteName}`;
 const canonicalURL = new URL(path, Astro.site);
 const ogImage = new URL("/images/og-image.png", Astro.site);
 
+const serviceArea = [
+  "Diepenbeek", "Hasselt", "Genk", "Bilzen-Hoeselt", "Kortessem",
+  "Zutendaal", "Alken", "Wellen", "Zonhoven",
+];
+
+const services = [
+  "Computerherstelling",
+  "Laptopherstelling",
+  "Pc-herstelling",
+  "Diagnose van computerproblemen",
+  "Laptopscherm vervangen",
+  "Laptopbatterij vervangen",
+  "SSD- en RAM-upgrade",
+  "Computer reinigen en koelpasta vervangen",
+  "Windows installeren of herinstalleren",
+  "Trage computer sneller maken",
+  "Virus en malware verwijderen",
+  "Back-up en gegevens terugzetten",
+  "Wifi- en netwerkproblemen oplossen",
+  "Computerhulp aan huis en ophaalservice",
+];
+
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
+  "@id": new URL("/#bedrijf", Astro.site).toString(),
   name: "NovaComputers",
-  alternateName: "Nova Computerherstel",
-  description: "PC- en laptopherstellingen, hardware upgrades, software oplossingen en onderhoud in Diepenbeek.",
+  alternateName: ["Nova Computerherstel", "NovaComputers Diepenbeek"],
+  slogan: "Jouw computer, mijn zorg!",
+  description:
+    "Computer- en laptopherstelling in Diepenbeek: pc en laptop herstellen, traag systeem versnellen, virussen verwijderen, Windows herinstalleren, scherm of batterij vervangen en SSD-upgrades. Persoonlijke computerhulp door Iris, ook voor wie niet technisch is.",
   image: ogImage.toString(),
+  logo: new URL("/logo-icon.svg", Astro.site).toString(),
   email: "iris@irisduym.be",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Diepenbeek",
+    postalCode: "3590",
+    addressRegion: "Limburg",
     addressCountry: "BE",
   },
-  areaServed: "Diepenbeek en omgeving",
+  geo: { "@type": "GeoCoordinates", latitude: 50.9085, longitude: 5.4187 },
+  areaServed: [
+    ...serviceArea.map((name) => ({ "@type": "City", name })),
+    {
+      "@type": "GeoCircle",
+      geoMidpoint: { "@type": "GeoCoordinates", latitude: 50.9085, longitude: 5.4187 },
+      geoRadius: "15000",
+    },
+  ],
+  founder: { "@type": "Person", name: "Iris", jobTitle: "Computertechnicus" },
+  knowsAbout: services,
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Computer- en laptopherstellingen",
+    itemListElement: services.map((name) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name, areaServed: "Diepenbeek en omgeving" },
+    })),
+  },
   url: Astro.site?.toString(),
   priceRange: "€€",
+  currenciesAccepted: "EUR",
 };
+
 ---
 
 <!doctype html>
-<html lang="nl">
+<html lang="nl-BE">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0a1b33" />
     <link rel="canonical" href={canonicalURL} />
     <meta name="generator" content={Astro.generator} />
 
@@ -53,6 +105,9 @@ const localBusinessSchema = {
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:locale" content="nl_BE" />
+    <meta name="geo.region" content="BE-VLI" />
+    <meta name="geo.placename" content="Diepenbeek" />
+    <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large"} />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
