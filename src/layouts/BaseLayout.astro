@@ -10,7 +10,7 @@ interface Props {
 }
 
 const { title, description, path = "/" } = Astro.props;
-const siteName = "ifixIT";
+const siteName = "NovaComputers";
 const fullTitle = title.includes(siteName) ? title : `${title} | ${siteName}`;
 const canonicalURL = new URL(path, Astro.site);
 const ogImage = new URL("/images/og-image.png", Astro.site);
@@ -18,8 +18,8 @@ const ogImage = new URL("/images/og-image.png", Astro.site);
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  name: "ifixIT",
-  alternateName: "I FIX IT",
+  name: "NovaComputers",
+  alternateName: "Nova Computerherstel",
   description: "PC- en laptopherstellingen, hardware upgrades, software oplossingen en onderhoud in Diepenbeek.",
   image: ogImage.toString(),
   email: "iris@irisduym.be",

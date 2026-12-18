@@ -17,7 +17,7 @@ const categories = [
 const faqs = [
   {
     id: "algemeen",
-    question: "Wat doet ifixit precies?",
+    question: "Wat doet NovaComputers precies?",
     answer:
       "Ik herstel pc's en laptops, zowel hardware als software. Van een kapot scherm tot een traag systeem, virusproblemen, dataherstel en meer. Eigenlijk alles wat met een defecte computer te maken heeft.",
   },
@@ -84,8 +84,8 @@ const whyChoose = [
 ---
 
 <BaseLayout
-  title="Veelgestelde vragen (FAQ) — ifixIT"
-  description="Antwoorden op de meest gestelde vragen over herstellingen, prijzen, garantie, doorlooptijd en de ophaalservice van ifixIT."
+  title="Veelgestelde vragen (FAQ) — NovaComputers"
+  description="Antwoorden op de meest gestelde vragen over herstellingen, prijzen, garantie, doorlooptijd en de ophaalservice van NovaComputers."
   path="/faq/"
 >
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
@@ -103,7 +103,7 @@ const whyChoose = [
       <div class="photo-glow" data-reveal>
         <Image
           src={faqVisual}
-          alt="Veelgestelde vragen bij ifixIT"
+          alt="Veelgestelde vragen bij NovaComputers"
           width={900}
           height={600}
           loading="eager"
@@ -210,7 +210,7 @@ const whyChoose = [
   <!-- Why choose -->
   <section class="bg-white py-12">
     <div class="container-page text-center" data-reveal>
-      <p class="text-sm font-bold uppercase tracking-[0.2em] text-brand-600">Waarom kiezen voor ifixit?</p>
+      <p class="text-sm font-bold uppercase tracking-[0.2em] text-brand-600">Waarom kiezen voor NovaComputers?</p>
       <div class="mt-8 grid grid-cols-2 gap-8 sm:grid-cols-5">
         {whyChoose.map((item) => (
           <div class="flex flex-col items-center gap-2 text-center">

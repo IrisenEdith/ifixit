@@ -1,6 +1,4 @@
 ---
-import { Image } from "astro:assets";
-import logoIcon from "../assets/logo-icon.png";
 
 const navItems = [
   { href: "/", label: "Home" },
@@ -17,19 +15,18 @@ const currentPath = Astro.url.pathname;
 <header class="sticky top-0 z-50 border-b border-white/10 bg-navy-900/95 backdrop-blur">
   <div class="container-page flex h-20 items-center justify-between">
     <a href="/" class="flex items-center gap-3 shrink-0">
-      <Image
-        src={logoIcon}
-        alt="ifixIT logo"
-        width={88}
-        height={80}
-        loading="eager"
-        class="h-10 w-10 object-contain"
+      <img
+        src="/logo-icon.svg"
+        alt="NovaComputers logo"
+        width="126"
+        height="96"
+        class="h-12 w-auto"
       />
       <span class="flex flex-col leading-none">
         <span class="font-display text-2xl font-bold tracking-tight">
-          <span class="text-white">ifix</span><span class="text-brand-400">IT</span>
+          <span class="text-white">Nova</span><span class="text-brand-400">Computers</span>
         </span>
-        <span class="font-mono text-[10px] tracking-[0.15em] text-white/50">UW IT. MIJN ZORG. UW RUST.</span>
+        <span class="font-mono text-[10px] tracking-[0.15em] text-white/50">JOUW COMPUTER, MIJN ZORG!</span>
       </span>
     </a>
 

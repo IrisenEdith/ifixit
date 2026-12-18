@@ -1,6 +1,6 @@
-# ifixIT
+# NovaComputers
 
-Website voor ifixIT (Iris) — PC- en laptopherstellingen, hardware upgrades, software oplossingen en onderhoud in Diepenbeek.
+Website voor NovaComputers (Iris) — PC- en laptopherstellingen, hardware upgrades, software oplossingen en onderhoud in Diepenbeek.
 
 Gebouwd met [Astro](https://astro.build) + [Tailwind CSS v4](https://tailwindcss.com) — statisch gegenereerd voor maximale snelheid en SEO.
 
