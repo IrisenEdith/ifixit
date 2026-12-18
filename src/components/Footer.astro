@@ -1,6 +1,4 @@
 ---
-import { Image } from "astro:assets";
-import logoIcon from "../assets/logo-icon.png";
 import IconMark from "./IconMark.astro";
 
 interface Props {
@@ -15,7 +13,7 @@ const year = new Date().getFullYear();
   <div class="container-page grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
     <div>
       <a href="/" class="flex items-center gap-2">
-        <Image src={logoIcon} alt="NovaComputers logo" width={72} height={66} loading="lazy" class="h-9 w-9 object-contain" />
+        <img src="/logo-icon.svg" alt="NovaComputers logo" width="126" height="96" loading="lazy" class="h-10 w-auto" />
         <span class="font-display text-xl font-bold tracking-tight">
           <span class="text-white">Nova</span><span class="text-brand-400">Computers</span>
         </span>
