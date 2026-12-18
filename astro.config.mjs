@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://novacomputers.netlify.app',
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !page.includes('/contact/bedankt/') })],
   vite: {
     plugins: [tailwindcss()],
   },
