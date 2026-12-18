@@ -1,0 +1,19 @@
+# NovaComputers
+
+> NovaComputers is een computer- en laptopherstelling in Diepenbeek (Limburg, België), gerund door Iris. Ze herstelt pc's en laptops (Windows), hardware en software, voor particulieren in Diepenbeek, Hasselt, Genk, Bilzen-Hoeselt, Kortessem, Zutendaal, Alken, Wellen, Zonhoven en omgeving. Slogan: "Jouw computer, mijn zorg!"
+
+- Iris herstelt elk toestel zelf; het gaat niet naar een externe hersteldienst.
+- Ze zoekt de echte oorzaak van een probleem in plaats van meteen onderdelen te vervangen.
+- De meeste herstellingen zijn klaar binnen 1 tot 3 werkdagen.
+- 3 maanden garantie op herstellingen. Diagnose: € 25. Prijs altijd vooraf besproken.
+- Ophaal- en terugbrengservice binnen 15 km (€ 10).
+- Extra geduld en uitleg in gewone taal voor oudere mensen en wie niet technisch is.
+- Contact: iris@irisduym.be of WhatsApp +32 476 28 48 47.
+
+## Pagina's
+
+- [Home](https://ifixit-be.netlify.app/): computer- en laptopherstelling in Diepenbeek
+- [Diensten & prijzen](https://ifixit-be.netlify.app/diensten/): diagnose, scherm en batterij vervangen, SSD/RAM-upgrade, reiniging, Windows installeren, virus verwijderen, back-up, wifi
+- [Over Iris](https://ifixit-be.netlify.app/over-mij/)
+- [Veelgestelde vragen](https://ifixit-be.netlify.app/faq/)
+- [Contact](https://ifixit-be.netlify.app/contact/)
